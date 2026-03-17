@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Data (large files, download with scripts/download_data.py)
+data/text8
+data/text8.zip
+
+# Checkpoints (not committed — too large, reproduce with training)
+checkpoints/*.npz
+checkpoints/*.npy
+
+# Visualisations
+tsne.png
+
+# Environment
+.venv/
+venv/
+*.egg-info/
